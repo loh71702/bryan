@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>加入 WhatsApp Channel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 自动跳转，延迟 3 秒 -->
+  <meta http-equiv="refresh" content="3;url=https://whatsapp.com/channel/0029VagMIDi96H4OcLeebC0H">
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom, #25D366, #128C7E);
+      color: white;
+    }
+    .container {
+      max-width: 500px;
+      margin: 50px auto;
+      background: white;
+      color: #333;
+      padding: 30px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+    .logo {
+      width: 120px;
+margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 24px;
+      margin-bottom: 15px;
+    }
+    p {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 15px 30px;
+      background-color: #25D366;
+      color: white;
+      font-size: 18px;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background-color: #128C7E;
+    }
+    .link-info {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #555;
+    }
+    .link-info a {
+      color: #25D366;
+      text-decoration: none;
+ }
+    .link-info a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- 可替换为你的品牌 Logo -->
+    <img class="logo" src="https://www.felementgroup.com/logo.png" alt="Felement Logo">
+    <h1>加入我们的 WhatsApp Channel</h1>
+    <p>获取最新活动资讯、独家优惠以及精彩内容推送！</p>
+    <a class="btn" href="https://whatsapp.com/channel/0029VagMIDi96H4OcLeebC0H" target="_blank">立即加入 WhatsApp Channel</a>
+    <div class="link-info">
+      如果页面没有自动跳转，请点击按钮，或访问我们的商品网页了解更多信息：<br>
+      <a href="https://www.felementgroup.com/Shop/Product/354675494" target="_blank">查看商品</a>
+    </div>
+  </div>
+</body>
+</html>
